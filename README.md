@@ -1,4 +1,4 @@
-# TP RDD - Traitement Parallèle et Distribué
+# Spark RDD: analyse des ventes
 
 Application Java utilisant Apache Spark pour l'analyse des données de ventes avec les RDD (Resilient Distributed Datasets).
 
